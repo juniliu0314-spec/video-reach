@@ -50,7 +50,7 @@ chmod 600 ~/.agent-reach/siliconflow.key
 ### 作为 Claude Code Skill 安装
 
 ```bash
-git clone https://github.com/<你的用户名>/video-reach.git
+git clone https://github.com/juniliu0314-spec/video-reach.git
 ln -s "$(pwd)/video-reach" ~/.claude/skills/video-reach
 ```
 
